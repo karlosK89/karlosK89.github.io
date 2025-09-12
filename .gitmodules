@@ -1,0 +1,3 @@
+[submodule "neon-arcade"]
+	path = neon-arcade
+	url = https://github.com/sidbxl/neon-arcade.git
